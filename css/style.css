@@ -1,23 +1,30 @@
-/*------------
-  RESET
--------------*/
-body{
-    margin:0px;
-    box-sizing: border-box;
-    padding: 0px;
-}
-/*---------------
-  TYPOGRAPHY
------------------*/
-/*---------------
-  GENERAL
------------------*/
-/*---------------
-  HEADER
----------------*/
-/*--------------
-    MAIN
-------------------*/
-/*----------------
-  FOOTER
-------------------*/
+/*
+-------------------------------------------------
+Import-------------------------------------------
+-------------------------------------------------
+*/
+
+/* /Importazione debug */
+@import '_partials/debug.css';
+/* /Importazione debug */
+/* Importazione reset */
+@import '_partials/reset.css';
+/* /Importazione reset */
+/* Importazione typography */
+@import '_partials/typography.css';
+/* /Importazione typography */
+/* Importazione common */
+@import '_partials/common.css';
+/* /Importazione common */
+/* Importazione utility */
+@import '_partials/utility.css';
+/* /Importazione utility */
+/* Importazione mobilefirst */
+@import '_partials/mobilefirst.css';
+/* /Importazione mobilefirst */
+/* Importanzione hover*/
+@import '_partials/hover.css';
+/* /Importazione hover*/
+/* Importazione responsive */
+@import '_partials/responsive.css';
+/* /Importazione responsive */

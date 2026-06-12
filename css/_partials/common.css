@@ -1,0 +1,80 @@
+/*
+-------------------------------------------------
+Common-------------------------------------------
+-------------------------------------------------
+*/
+
+a.btn {
+    all: unset;
+    cursor: pointer;
+}
+
+li {
+    list-style-type: none;
+}
+
+.progress {
+    cursor: pointer;
+}
+/*
+-------------------------------------------------
+Hover-------------------------------------------
+-------------------------------------------------
+*/
+
+#col-music .upgrade a.btn:hover {
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+#col-music li > a.btn h4:hover,
+#col-nav li >a.btn:hover {
+    transition: color 0.5s;
+    color: var(--bg-color1);
+}
+
+#col-music #recent-list .image-cover div.overlay:hover,
+#col-music #ai-list .image-cover div.overlay:hover,
+#col-music #bestartist-list .image-cover.round-image div.overlay:hover {
+    opacity: 1;
+}
+
+#col-nav ul.menu > li a.btn:hover {
+    color: var(--bg-color1);
+    border-left: 2px solid var(--bg-color7);
+}
+
+#col-nav .account .download a.btn h5:hover {
+    color: var(--bg-color1);
+}
+
+#col-nav .playlist .add a.btn > h5:hover {
+    color: var(--bg-color1);
+}
+
+#footer-container #track a.btn > h6:hover {
+    color: var(--bg-color1);
+    text-decoration: underline;
+}
+
+#footer-container #track .icone-like-add > a.btn:hover,
+#footer-container #track .icone-like-add a.btn {
+    color:var(--bg-color1)
+}
+
+#footer-container #audio-system .system-top li.play:hover {
+    transform: scale(1.2);
+    transition: scale 0.5s;
+}
+
+#footer-container #audio-system .system-bottom .time-progress-bar:hover::before,
+#footer-container #volume .volume-progress-bar:hover::before {
+    background-color: var(--bg-color7);
+    cursor: pointer;
+}
+
+#footer-container #audio-system .system-bottom .time-progress-bar:hover::after,
+#footer-container #volume .volume-progress-bar:hover::after {
+    display: block;
+    cursor: pointer;
+}

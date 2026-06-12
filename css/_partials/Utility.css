@@ -1,0 +1,39 @@
+/*
+-------------------------------------------------
+Utility-------------------------------------------
+-------------------------------------------------
+*/
+
+.image {
+    width: 100%;
+    display: block;
+}
+
+.flex-row {
+    display: flex;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.space-btw {
+    justify-content: space-between;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.justify-center {
+    justify-content: center;
+}

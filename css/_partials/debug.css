@@ -1,0 +1,106 @@
+/*
+-------------------------------------------------
+Debug--------------------------------------------
+-------------------------------------------------
+*/
+
+/* MAIN*/
+/* col-nav */
+.debug #col-nav {
+    background-color: rgb(237, 98, 183);
+    border: 1px dashed black;
+}
+
+.debug .logo {
+    background-color: rgb(177, 72, 107);
+    border: 1px dashed white;
+}
+
+.debug .menu {
+    background-color: rgb(184, 96, 125);
+    border: 1px dashed white;
+}
+
+.debug .playlist {
+    background-color: pink;
+    border: 1px dashed rgb(0, 0, 0);
+}
+
+.debug .playlist .add {
+    background-color: crimson;
+    border: 1px dashed white;
+}
+
+.debug .playlist .list {
+    background-color: purple;
+    border: 1px dashed white;
+}
+
+.debug .account {
+    background-color: rgb(154, 15, 112);
+    border: 1px dashed white;
+}
+
+/* /col-nav */
+
+/* col-music */
+.debug #col-music {
+    background-color: rgb(63, 117, 233);
+    border: 1px dashed black;
+}
+
+.debug .upgrade {
+    background-color: rgb(43, 170, 239);
+    border: 1px dashed white;
+}
+
+.debug .music-box {
+    background-color: rgb(81, 106, 219);
+    border: 1px dashed white;
+}
+
+.debug #main-container ul.flex-row.justify-center.wrap {
+    background-color: rgb(63, 23, 222);
+    border: 1px dashed white;
+}
+
+.debug #recent-list,
+.debug #ai-list,
+.debug #bestartist-list {
+    background-color: rgb(74, 151, 210);
+    border: 1px dashed rgb(0, 0, 0);
+}
+/* col-music */
+/* /MAIN*/
+
+/* FOOTER*/
+.debug footer#footer-container {
+    background-color: rgb(175, 236, 163);
+    border: 1px dashed black;
+}
+
+.debug #track {
+    background-color: rgb(123, 214, 124);
+    border: 1px dashed white;
+}
+
+.debug #audio-system {
+    background-color: rgb(51, 172, 40);
+    border: 1px dashed white;
+}
+
+.debug #audio-system .system-top {
+    background-color: green;
+    border: 1px dashed white;
+}
+
+.debug #audio-system .system-bottom {
+    background-color: greenyellow;
+    border: 1px dashed white;
+}
+
+.debug #volume {
+    background-color: rgb(18, 100, 18);
+    border: 1px dashed white;
+}
+/* /FOOTER*/

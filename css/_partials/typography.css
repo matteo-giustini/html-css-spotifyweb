@@ -1,0 +1,36 @@
+/*
+-------------------------------------------------
+Typography---------------------------------------
+-------------------------------------------------
+*/
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: -0.5px;
+}
+h2 /* ex Recently played*/ {
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+h3 /* ex John Doe, Titoli canzoni come Heavy Metal*/ {
+    font-size: .75rem;
+    font-weight: 900;
+}
+
+h4 /* PLAYLIST e UPGRADE*/ {
+    font-size: .75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+h5 /* ex home, cerca, nome playlist, subtitle*/ {
+    font-size: .75rem;
+    font-weight: 600;
+}
+
+h6 /*ex brano nome in footer */ {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--bg-color6);
+}

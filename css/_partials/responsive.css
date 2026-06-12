@@ -1,0 +1,156 @@
+/*
+-------------------------------------------------
+Responsive---------------------------------------
+-------------------------------------------------
+*/
+
+/* s */
+@media screen and (min-width: 576px) {
+    /* MAIN */
+    /* SIDENAV */
+    main #col-nav {
+        width: 230px;
+    }
+
+    #col-nav {
+        padding: 20px 0 5px;
+    }
+    
+    .logo .logotipo.image.from-s {
+        display: flex;
+        margin: 0 0 23px 20px;
+    } 
+    
+    .logo .logo-small.image.only-xs {
+        display: none;
+    }
+
+    .menu li a.btn h5.from-s,
+    .menu li .flex-row {
+        display: flex;
+        gap: 10px;
+    }
+    
+    ul.menu img.image {
+        padding: 0;
+    }
+
+    .menu a.btn.flex-row,
+    .account .download a.btn.flex-row,
+    .account .user-image a.btn.flex-row {
+        display: flex;
+        justify-content: flex-start;
+        padding: 7px 0 7px 20px;
+    }
+
+    .playlist.from-s {
+        display: flex;
+        margin: 18px 0 0 20px;
+        color: var(--bg-color6);
+        padding: 5px 0 0;
+    }
+
+    .playlist ul.list > li {
+        padding: 7px 0;
+    }
+
+    .playlist .add {
+        padding: 5px 0;
+    }
+
+    .playlist .add i {
+        font-size: 38px;
+        margin: 5px 0;
+    }
+
+    .playlist .add .flex-row {
+        align-items: center;
+    }
+
+    #col-nav .account .download a.btn > h5 {
+        color: var(--bg-color6);
+    }
+
+    #col-nav .account .download a.btn > h5.from-s,
+    #col-nav .account .user-image a.btn > h3.from-s,
+    #col-nav .account .download .flex-row,
+    #col-nav .account .user-image .flex-row,
+    .playlist .add a.btn.flex-row {
+        display: flex;
+        gap: 10px;
+    }
+
+    .account > hr.from-s {
+        display: flex;
+        margin: 0 20px;
+    }
+    /*SIDENAV*/
+
+    /*MUSIC SPACE*/
+    .upgrade {
+        right: 0;
+        top: 0;
+        left: 230px;
+    }
+    /*/MUSIC SPACE*/
+    /* MAIN */
+
+    /*FOOTER*/
+    #footer-container img.image {
+        justify-content: center;
+        width: 39px;
+    }
+    /*FOOTER*/
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+    /* MAIN */
+    #recent-list .row .track,
+    #ai-list .row .track,
+    #bestartist-list .row .track {
+        flex-shrink: 0;
+        width: calc((100% - 30px) / 4);
+    }
+    /* MAIN */
+
+    /* FOOTER */
+    #footer-container #track .icone-like-add.flex-column {
+        text-align: right;
+        display: flex;
+        padding-left: 40px;
+    }
+
+    #footer-container #track,
+    #footer-container #volume {
+        width: 210px;
+    }
+    /* FOOTER */
+}
+
+/* l */
+@media screen and (min-width: 992px) {
+    /* MAIN */
+    #recent-list .row .track,
+    #ai-list .row .track,
+    #bestartist-list .row .track {
+        flex-shrink: 0;
+        width: calc((100% - 50px) / 6);
+    }
+
+    #col-music #recent-list .image-cover .overlay .icon-overlay {
+        font-size: 90px;
+    }
+    /* MAIN */
+
+    /* FOOTER */
+    #volume .flex-row {
+        gap: 18px;
+    }
+
+    #footer-container #audio-system {
+        width: 520px;
+        flex-grow: 0;
+    }
+    /* FOOTER */
+}
